@@ -1,7 +1,6 @@
-Welcome to the startstrong wiki!
+# Welcome to the Start Strong wiki!
 
-# Red Hat - Helpful Articles
-## Red Hat - Helpful Articles
+
 ### Red Hat - Helpful Articles
 
 OpenShift Installation Assistance from Red Hat
